@@ -1,0 +1,235 @@
+import { ArrowRight } from 'lucide-react';
+
+const projects = [
+  {
+    id: 1,
+    title: 'School Dropout Prevention',
+    description: 'Identifying and supporting at-risk students through counseling and mentorship programs.',
+  },
+  {
+    id: 2,
+    title: 'Women Empowerment Initiative',
+    description: 'Creating opportunities for women through skill development and leadership training.',
+  },
+  {
+    id: 3,
+    title: 'Youth Leadership Academy',
+    description: 'Building the next generation of leaders through comprehensive training programs.',
+  },
+  {
+    id: 4,
+    title: 'Education Access Initiative',
+    description: 'Providing scholarships and resources to underprivileged students.',
+  },
+  {
+    id: 5,
+    title: 'Community Development',
+    description: 'Empowering local communities to create sustainable change.',
+  },
+];
+
+export default function Projects() {
+  return (
+    <section id="projects" className="py-20 bg-gray-50">
+      <div className="max-w-7xl mx-auto px-4">
+        {/* Section Title */}
+        <div className="text-center mb-12 lg:hidden order-1">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-8 text-gray-800">Our Featured Projects</h2>
+        </div>
+
+        {/* Desktop Layout */}
+        <div className="hidden lg:block">
+          <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+            {/* Left Side - Project List */}
+            <div className="space-y-6 lg:space-y-8 animate-slideUp">
+              <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-8 lg:mb-12 text-gray-800">Our Featured Projects</h2>
+              <div className="space-y-6 lg:space-y-8">
+                {projects.map((project) => (
+                  <div
+                    key={project.id}
+                    className="group p-6 lg:p-8 rounded-lg bg-white border border-gray-200 hover:border-primary transition-all hover:shadow-lg"
+                  >
+                    <h3 className="text-xl lg:text-2xl font-semibold mb-3 lg:mb-4 text-gray-800 group-hover:text-primary transition-colors">
+                      {project.title}
+                    </h3>
+                    <p className="text-gray-600 text-base lg:text-lg mb-4 lg:mb-5">
+                      {project.description}
+                    </p>
+                    <a
+                      href="#"
+                      className="inline-flex items-center gap-2 text-primary hover:gap-3 transition-all font-semibold text-base lg:text-lg"
+                    >
+                      Read More <ArrowRight className="h-4 w-4 lg:h-5 lg:w-5" />
+                    </a>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* Right Side - Circular Layout */}
+            <div className="relative h-[500px] sm:h-[600px] lg:h-[700px] flex items-center justify-center">
+              <div className="relative w-full h-full max-w-md mx-auto">
+                {/* Center Circle - Larger size */}
+                <div className="absolute w-40 h-40 sm:w-56 sm:h-56 lg:w-64 lg:h-64 xl:w-72 xl:h-72 rounded-full overflow-hidden shadow-xl border-4 lg:border-6 border-primary left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2">
+                  <img
+                    src="https://images.unsplash.com/photo-1497486751825-1233686d5d80?w=400&q=80"
+                    alt="Main Project"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+
+                {/* Orbital Circles with Perfect Positioning - Larger size */}
+                <div className="absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2">
+                  {/* Top Image - Increased mobile spacing */}
+                  <div className="absolute w-28 h-28 sm:w-32 sm:h-32 lg:w-36 lg:h-36 rounded-full overflow-hidden shadow-lg border-2 border-secondary hover:scale-110 transition-transform cursor-pointer"
+                       style={{ left: '50%', top: '-210px', transform: 'translate(-50%, 0)' }}>
+                    <img
+                      src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=300&q=80"
+                      alt="Project 1"
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
+
+                  {/* Top Right Image */}
+                  <div className="absolute w-28 h-28 sm:w-32 sm:h-32 lg:w-36 lg:h-36 rounded-full overflow-hidden shadow-lg border-2 border-secondary hover:scale-110 transition-transform cursor-pointer"
+                       style={{ left: '140px', top: '-90px', transform: 'translate(-50%, -50%)' }}>
+                    <img
+                      src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=300&q=80"
+                      alt="Project 2"
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
+
+                  {/* Bottom Right Image */}
+                  <div className="absolute w-28 h-28 sm:w-32 sm:h-32 lg:w-36 lg:h-36 rounded-full overflow-hidden shadow-lg border-2 border-secondary hover:scale-110 transition-transform cursor-pointer"
+                       style={{ left: '140px', top: '90px', transform: 'translate(-50%, -50%)' }}>
+                    <img
+                      src="https://images.unsplash.com/photo-1523050854073-702d18b0d3b7?w=300&q=80"
+                      alt="Project 3"
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
+
+                  {/* Bottom Left Image */}
+                  <div className="absolute w-28 h-28 sm:w-32 sm:h-32 lg:w-36 lg:h-36 rounded-full overflow-hidden shadow-lg border-2 border-secondary hover:scale-110 transition-transform cursor-pointer"
+                       style={{ left: '-140px', top: '90px', transform: 'translate(-50%, -50%)' }}>
+                    <img
+                      src="https://images.unsplash.com/photo-1531545514256-b1400bc00f31?w=300&q=80"
+                      alt="Project 4"
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
+
+                  {/* Top Left Image */}
+                  <div className="absolute w-28 h-28 sm:w-32 sm:h-32 lg:w-36 lg:h-36 rounded-full overflow-hidden shadow-lg border-2 border-secondary hover:scale-110 transition-transform cursor-pointer"
+                       style={{ left: '-140px', top: '-90px', transform: 'translate(-50%, -50%)' }}>
+                    <img
+                      src="https://images.unsplash.com/photo-1517164850305-99a3e65bb47e?w=300&q=80"
+                      alt="Project 5"
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Mobile Layout */}
+        <div className="lg:hidden">
+          {/* Circular Layout */}
+          <div className="relative h-[400px] sm:h-[500px] order-2 flex items-center justify-center mb-12">
+            <div className="relative w-full h-full max-w-sm mx-auto">
+              {/* Center Circle - Mobile size */}
+              <div className="absolute w-32 h-32 sm:w-40 sm:h-40 rounded-full overflow-hidden shadow-xl border-4 border-primary left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2">
+                <img
+                  src="https://images.unsplash.com/photo-1497486751825-1233686d5d80?w=400&q=80"
+                  alt="Main Project"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+
+              {/* Orbital Circles - Mobile positioning */}
+              <div className="absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2">
+                {/* Top Image */}
+                <div className="absolute w-20 h-20 sm:w-24 sm:h-24 rounded-full overflow-hidden shadow-lg border-2 border-secondary hover:scale-110 transition-transform cursor-pointer"
+                     style={{ left: '50%', top: '-160px', transform: 'translate(-50%, 0)' }}>
+                  <img
+                    src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=300&q=80"
+                    alt="Project 1"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+
+                {/* Top Right Image */}
+                <div className="absolute w-20 h-20 sm:w-24 sm:h-24 rounded-full overflow-hidden shadow-lg border-2 border-secondary hover:scale-110 transition-transform cursor-pointer"
+                     style={{ left: '100px', top: '-80px', transform: 'translate(-50%, -50%)' }}>
+                  <img
+                    src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=300&q=80"
+                    alt="Project 2"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+
+                {/* Bottom Right Image */}
+                <div className="absolute w-20 h-20 sm:w-24 sm:h-24 rounded-full overflow-hidden shadow-lg border-2 border-secondary hover:scale-110 transition-transform cursor-pointer"
+                     style={{ left: '100px', top: '80px', transform: 'translate(-50%, -50%)' }}>
+                  <img
+                    src="https://images.unsplash.com/photo-1523050854073-702d18b0d3b7?w=300&q=80"
+                    alt="Project 3"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+
+                {/* Bottom Left Image */}
+                <div className="absolute w-20 h-20 sm:w-24 sm:h-24 rounded-full overflow-hidden shadow-lg border-2 border-secondary hover:scale-110 transition-transform cursor-pointer"
+                     style={{ left: '-100px', top: '80px', transform: 'translate(-50%, -50%)' }}>
+                  <img
+                    src="https://images.unsplash.com/photo-1531545514256-b1400bc00f31?w=300&q=80"
+                    alt="Project 4"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+
+                {/* Top Left Image */}
+                <div className="absolute w-20 h-20 sm:w-24 sm:h-24 rounded-full overflow-hidden shadow-lg border-2 border-secondary hover:scale-110 transition-transform cursor-pointer"
+                     style={{ left: '-100px', top: '-80px', transform: 'translate(-50%, -50%)' }}>
+                  <img
+                    src="https://images.unsplash.com/photo-1517164850305-99a3e65bb47e?w=300&q=80"
+                    alt="Project 5"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Project List - Order 3 */}
+          <div className="space-y-6 animate-slideUp order-3">
+            <div className="space-y-6">
+              {projects.map((project) => (
+                <div
+                  key={project.id}
+                  className="group p-6 rounded-lg bg-white border border-gray-200 hover:border-primary transition-all hover:shadow-lg"
+                >
+                  <h3 className="text-xl font-semibold mb-3 text-gray-800 group-hover:text-primary transition-colors">
+                    {project.title}
+                  </h3>
+                  <p className="text-gray-600 text-base mb-4">
+                    {project.description}
+                  </p>
+                  <a
+                    href="#"
+                    className="inline-flex items-center gap-2 text-primary hover:gap-3 transition-all font-semibold text-base"
+                  >
+                    Read More <ArrowRight className="h-4 w-4" />
+                  </a>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
